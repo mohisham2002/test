@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables (Private keys/DB URIs)
+.env
+backend/.env
+frontend/.env
+
+# Build folders
+dist/
+frontend/dist/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
